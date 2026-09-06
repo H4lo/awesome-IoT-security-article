@@ -562,6 +562,9 @@ https://mp.weixin.qq.com/s/xVU8o5NcbFYmy0yPJfiwVQ
 
 
 # 固件分析
+[IoT Firmware Penetration Testing with AI: From Image to Root](https://dark-moon.org/blog/iot-firmware-penetration-testing-with-ai/)
+- 摘要: 该文章演示了如何使用自主 AI 智能体对物联网固件进行渗透测试，从提取固件镜像、分析文件系统与服务，到定位可利用漏洞并获得 root 权限，并为每个发现提供可复现的利用证据。
+
 [Resolving Stack Strings with Emulation](https://www.0ffset.net/reverse-engineering/capstone-resolving-stack-strings/)
 - 摘要: 该文章深入探讨了解密恶意软件中的字符串的复杂性，以Conti勒索软件为案例研究。该勒索软件对每个字符串都有独特的解密程序，并在执行过程中在堆栈上构建加密字符串。作者建议使用Capstone反汇编器和Unicorn仿真框架创建一个独立的解密器，这比依赖外部平台更有效，也更具适应性。文章提供了解密过程的全面指南，包括识别加密程序和执行解密代码。作者还讨论了管理不同的加法、减法、乘法等方法的挑战，以及使用Unicorn进行仿真的用途。他们还强调了找到解密函数和构建的堆栈字符串的交叉引用的必要性。文章以开发一个自动化脚本来解密找到的字符串作为结尐。作者还讨论了仿真准备过程，包括需要初始化某些寄存器以避免错误。他们还提供了仿真过程的详细步骤，包括调试和错误处理。文章最后向读者提出挑战，改进脚本并解密样本中的100%内联字符串。
 
