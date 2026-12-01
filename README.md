@@ -180,9 +180,6 @@ https://xz.aliyun.com/
 [GL.iNet's cloud service pushed malware onto its routers and KVMs](https://www.grep.tips/articles/glinet-goodcloud-malware-routers-kvms)
 - 摘要: Attackers used a flaw in GL.iNet's GoodCloud remote-management service to plant custom malware on GL.iNet routers and KVM devices. The cloud side is fixed, but the implant stays on infected devices.
 
-
-
-
 [CVE-2024-52320 and More: Planet Switches Expose Networks to Attack](https://securityonline.info/cve-2024-52320-and-more-planet-switches-expose-networks-to-attack/)
 - 摘要: 1. Claroty研究员Tomer Goldschmidt最近的报告中揭示了Planet WGS-804HPT工业交换机中的三个关键漏洞，这些交换机广泛应用于建筑和家庭自动化系统。
 2. 这些交换机对于物联网设备、IP监控摄像头和无线局域网等网络应用至关重要，但被发现存在远程代码执行的漏洞。
